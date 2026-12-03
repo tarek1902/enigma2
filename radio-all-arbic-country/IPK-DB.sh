@@ -1,7 +1,7 @@
 #!/bin/s
 set -e
 
-BASE="https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main"
+BASE="https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/radio-all-arbic-country"
 IPK="enigma2-plugin-extensions-radiomaroc_1.0.ipk"
 DEB="enigma2-plugin-extensions-radiomaroc_1.0.deb"
 
