@@ -1,25 +1,19 @@
-#!/bin/s
-set -e
-
-BASE="https://raw.githubusercontent.com/tarek1902/enigma2/refs/heads/main/radio-all-arbic-country"
-IPK="enigma2-plugin-extensions-radiomaroc_1.0.ipk"
-DEB="enigma2-plugin-extensions-radiomaroc_1.0.deb"
-
-if command -v opkg >/dev/null 2>&1; then
-    wget -qO "/tmp/$IPK" "$BASE/$IPK"
-    opkg install --force-reinstall "/tmp/$IPK"
-
-elif command -v dpkg >/dev/null 2>&1; then
-    wget -qO "/tmp/$DEB" "$BASE/$DEB"
-    dpkg -i "/tmp/$DEB"
-
-else
-    echo "Unsupported system: opkg/dpkg not found"
-    exit 1
-fi
-
-echo "         UPLOADED BY TARK_HANFY    "
-
+#!/bin/sh
+ # 
+ # # 
+cd /tmp
+set -e 
+wget "https://github.com/tarek1902/enigma2/raw/main/radio-all-arbic-country/radio-all-arbic-country.tar.gz"
+wait
+tar -xzf radio-all-arbic-country.tar.gz  -C /
+wait
+cd ..
+set +e
+rm -f /tmp/radio-all-arbic-country.tar.gz
+echo "   UPLOADED BY  >>>>   TAREKHANFY "   
+sleep 4;                                                                                                                  
+echo ". >>>>         RESTARING     <<<<"
+echo "**********************************************************************************"
+wait
 killall -9 enigma2
-
-sleep 2;
+exit 0
