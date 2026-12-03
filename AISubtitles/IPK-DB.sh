@@ -3,13 +3,13 @@
  # # 
 cd /tmp
 set -e 
-wget "https://github.com/tarek1902/enigma2/raw/main/radio-all-arbic-country/radio-all-arbic-country.tar.gz"
+wget "https://github.com/tarek1902/enigma2/raw/main/AISubtitles/AISubtitles.tar.gz"
 wait
-tar -xzf radio-all-arbic-country.tar.gz  -C /
+tar -xzf AISubtitles.tar.gz  -C /
 wait
 cd ..
 set +e
-rm -f /tmp/radio-all-arbic-country.tar.gz
+rm -f /tmp/AISubtitles.tar.gz
 echo "   UPLOADED BY  >>>>   TAREKHANFY "   
 sleep 4;                                                                                                                  
 echo ". >>>>         RESTARING     <<<<"
